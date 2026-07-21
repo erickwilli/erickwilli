@@ -1,4 +1,4 @@
-# Olá, eu sou Erick Oliveira! 👋
+# Olá, eu sou Erick! 👋
 
 ## Data Analyst | Business Intelligence | SQL Server | Power BI
 
